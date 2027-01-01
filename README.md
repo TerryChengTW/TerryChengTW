@@ -48,21 +48,21 @@
 
 <div align="center">
   
-![Terry's GitHub Stats](https://github-readme-stats.vercel.app/api?username=TerryChengTW&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
+![Terry's GitHub Stats](https://github-readme-stats.vercel.app/api?username=TerryChengTWN&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TerryChengTW&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&exclude_repo=TerryChengTW)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TerryChengTWN&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&exclude_repo=TerryChengTWN)
 
 </div>
 
 ## Featured Projects
 
-**🏦 [Dc3n](https://github.com/TerryChengTW/Dc3n)** - Cryptocurrency Exchange (Full-Stack Side Project)  
+**🏦 [Dc3n](https://github.com/TerryChengTWN/Dc3n)** - Cryptocurrency Exchange (Full-Stack Side Project)  
 *Complete trading platform with both frontend and backend implementation*
 
-**⚡ [Order Matching Engine](https://github.com/TerryChengTW/dc3n-order-matching-engine)** - Trading Engine Component  
+**⚡ [Order Matching Engine](https://github.com/TerryChengTWN/dc3n-order-matching-engine)** - Trading Engine Component  
 *Core matching algorithm for the Dc3n exchange system*
 
-**💼 [Stylish](https://github.com/TerryChengTW/Stylish)** - E-commerce Platform (Full-Stack)  
+**💼 [Stylish](https://github.com/TerryChengTWN/Stylish)** - E-commerce Platform (Full-Stack)  
 *Complete web application with modern frontend and Spring Boot backend*
 
 ## Connect with Me
@@ -73,7 +73,7 @@
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=TerryChengTW&label=Profile%20views&color=0e75b6&style=flat)
+![Profile Views](https://komarev.com/ghpvc/?username=TerryChengTWN&label=Profile%20views&color=0e75b6&style=flat)
 
 *"Creating user-friendly applications that make complex trading accessible to everyone"*
 
