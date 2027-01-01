@@ -48,9 +48,7 @@
 
 <div align="center">
   
-![Terry's GitHub Stats](https://github-readme-stats.vercel.app/api?username=TerryChengTWN&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TerryChengTWN&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&exclude_repo=TerryChengTWN)
+![Top Languages](./profile/top-langs.svg)
 
 </div>
 
