@@ -6,20 +6,16 @@
 
 ## About Me
 
-**AI-First Software Engineer** with expertise in backend development and a passion for **FinTech & Blockchain** innovation. Leveraging AI assistance for 99% of development work for 2+ years.
+**Backend Engineer working on internal AI platforms (R&D)**, building with AI every day since 2023.
 
-**🏢 Currently Working**
-- 💼 Backend Engineer working primarily with **Java** in production
-- 🏥 Currently working on **financial-healthcare data exchange protocols** in production environment
+**🏢 Currently Working On**
+- 🤖 Internal platforms and tooling for **AI agents**
+- 🔌 **MCP servers**, agent skills and agent workspaces
+- ☕ Backend development with **Java** and **Python**
 
-**🚀 Side Projects & Experience**
-- 🐍 Building **trading tools & financial side projects** with **Python**  
-- 📊 Side projects focus on **trading system integration** and **market data management**
-- 🔗 Experience with **exchange APIs**, **order management**, and **financial data processing**
-
-**🎯 Interests & Learning**
-- 🏗️ Passionate about **system architecture** research, analysis, and design discussions
-- 📚 Continuously exploring financial technology and blockchain applications
+**🚀 Side Projects**
+- 📊 **Trading tools** and market data management with **Python**
+- 🔎 AI-assisted research and personal knowledge bases
 
 ## Tech Stack
 
