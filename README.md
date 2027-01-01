@@ -1,7 +1,7 @@
 # Hi there, I'm Terry Cheng 👋
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=7aa2f7&center=true&vCenter=true&width=450&lines=Backend+Engineer;FinTech+%26+Blockchain+Enthusiast;Java+%7C+Python+Developer;Building+Trading+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=7aa2f7&center=true&vCenter=true&width=450&lines=Backend+Engineer;Internal+AI+Platforms;AI+Agents+%26+MCP;Java+%7C+Python" alt="Typing SVG" />
 </div>
 
 ## About Me
@@ -48,27 +48,10 @@
 
 </div>
 
-## Featured Projects
-
-**🏦 [Dc3n](https://github.com/TerryChengTWN/Dc3n)** - Cryptocurrency Exchange (Full-Stack Side Project)  
-*Complete trading platform with both frontend and backend implementation*
-
-**⚡ [Order Matching Engine](https://github.com/TerryChengTWN/dc3n-order-matching-engine)** - Trading Engine Component  
-*Core matching algorithm for the Dc3n exchange system*
-
-**💼 [Stylish](https://github.com/TerryChengTWN/Stylish)** - E-commerce Platform (Full-Stack)  
-*Complete web application with modern frontend and Spring Boot backend*
-
-## Connect with Me
-
-📧 **Email**: [terrydev.tw@gmail.com](mailto:terrydev.tw@gmail.com)
-
 ---
 
 <div align="center">
 
 ![Profile Views](https://komarev.com/ghpvc/?username=TerryChengTWN&label=Profile%20views&color=0e75b6&style=flat)
-
-*"Creating user-friendly applications that make complex trading accessible to everyone"*
 
 </div>
